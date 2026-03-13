@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>"Это заголовок страницы"</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 20px;
+  }
+
+  .reviews-container {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: stretch;
+    gap: 20px;
+  }
+
+  .review-card {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    flex: 1 1 250px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .review-title {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    font-weight: bold;
+  }
+
+  .review-text {
+    font-size: 1em;
+    color: #333;
+  }
+
+  @media(max-width: 600px) {
+    .review-card {
+      flex-basis: 100%;
+    }
+  }
+
+</style>
+</head>
+<body>
+
+<h1>Это заголовок страницы</h1>
+
+<div class="reviews-container">
+  <div class="review-card">
+    <div class="review-title">Подзаголовок 1</div>
+    <div class="review-text">Описание под заголовком 1.</div>
+  </div>
+  <div class="review-card">
+    <div class="review-title">Подзаголовок 2</div>
+    <div class="review-text">Описание под заголовком 2</div>
+  </div>
+  <div class="review-card">
+    <div class="review-title">Подзаголовок 3</div>
+    <div class="review-text">Описание под заголовком 3</div>
+  </div>
+  <div class="review-card">
+    <div class="review-title">Подзаголовок 4</div>
+    <div class="review-text">Описание под заголовком 4</div>
+  </div>
+</div>
+
+</body>
+</html>
